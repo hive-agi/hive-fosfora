@@ -5,10 +5,10 @@
   org.clojure/data.json {:mvn/version "2.5.2"}
 
   ;; The IAddon contract, not the host: any host can mount this jar.
-  io.github.hive-agi/hive-addon {:mvn/version "1.1.16"}
+  io.github.hive-agi/hive-addon {:mvn/version "1.1.19"}
 
   ;; Result values.
-  io.github.hive-agi/hive-dsl   {:mvn/version "0.8.4"}}
+  io.github.hive-agi/hive-dsl   {:mvn/version "0.8.6"}}
 
  :aliases
  {:build {:deps {io.github.hive-agi/hive-build {:mvn/version "0.3.7"}}
